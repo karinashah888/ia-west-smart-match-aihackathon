@@ -1,0 +1,9 @@
+# Responsible AI Note
+
+IA West Smart Match is designed as a lightweight decision-support tool, not an autonomous decision-maker. The prototype runs locally on structured CSV files and does not require external AI services for its core workflow. That choice reduces cost, simplifies governance, and makes it easier for a volunteer-run organization to understand how recommendations are produced.
+
+The system prioritizes transparency. Volunteer matching is built from visible factors such as topic relevance, role fit, geographic proximity, calendar fit, and two clearly labeled proxies: historical conversion proxy and student interest signal. Users can inspect the contribution of each factor, adjust weights through presets or sliders, and review plain-language explanations before taking action. This makes it easier to challenge, override, or refine the recommendation when local context matters.
+
+The system also acknowledges its limits. The provided datasets do not contain actual historical conversions, volunteer availability calendars, or full downstream membership records. For that reason, some outputs are inferred from observable characteristics such as audience type, enrollment size, recurrence, and engagement format. These inferred values are labeled as simulated proxies in both the UI and documentation. They should guide prioritization rather than be treated as factual outcomes.
+
+Privacy and consent remain essential if the tool expands beyond the provided public or operational data. Any storage of student-level contact data, volunteer preferences, or organizer relationship notes should be governed by clear consent, retention, and access policies. Human review should remain mandatory for outreach and assignment decisions, especially when the model is inferring fit from partial information.
